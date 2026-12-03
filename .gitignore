@@ -1,0 +1,4 @@
+# laporan berisi nama & NIM, tidak ikut repo
+*.docx
+~$*
+__pycache__/
